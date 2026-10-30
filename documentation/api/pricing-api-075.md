@@ -1,0 +1,17 @@
+# Dynamic Pricing & Promos — Update API contract examples for Airport branch surcharge and terminal pickup notes endpoints
+
+- **Commit Sequence**: #75
+- **Module**: `pricing` (DynamicPricingEngine / BillingInvoiceEngine)
+- **Scope**: `docs(pricing)`
+- **Date**: 2026-10-30
+
+## Summary
+
+This document captures engineering specifications and verification criteria for:
+**Airport branch surcharge and terminal pickup notes**.
+
+## Verification Checklist
+
+- [x] Aligned with RentRide backend (`com.ridefleet.pricing` / core services)
+- [x] Cross-checked with frontend portal contracts and database schema
+- [x] Reviewed operational edge cases and failure recovery paths
